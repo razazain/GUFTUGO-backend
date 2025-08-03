@@ -64,7 +64,8 @@ const server = app.listen(PORT, () => {
 const io = require('socket.io')(server, {
   pingTimeout: 60000,
   cors: {
-    origin: "http://localhost:3000", //change the link after frontend deploy
+    origin: "https://guftugo.netlify.app",
+    // origin: "http://localhost:3000", //Local
     methods: ['GET', 'POST'],
   }
 });
