@@ -7,8 +7,7 @@
     "node": "22.x"
   },
   "scripts": {
-    "start": "nodemon backend/server.js",
-    "build": "npm install && npm install --prefix frontend && npm run build --prefix frontend"
+    "start": "node server.js"
   },
   "author": "zain",
   "license": "ISC",

@@ -55,12 +55,12 @@ app.use(errorHandler);
 
 // Start the Server
 const PORT = process.env.PORT || 5000;
-// const server = app.listen(PORT, () => {
-//   console.log(`Server is running on port ${PORT}`);
-// });
+const server = app.listen(PORT, () => {
+  console.log(`Server is running on port ${PORT}`);
+});
 
 
-const server = http.createServer(app);
+//const server = http.createServer(app);
 const io = require('socket.io')(server, {
   pingTimeout: 60000,
   cors: {
